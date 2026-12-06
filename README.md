@@ -114,3 +114,8 @@ console.log("system time", new Date());
 console.log("ntp time", result.now);
 console.log("offset (ms)", result.offset);
 ```
+
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
+Report security problems as described in the [Security Policy](SECURITY.md).
