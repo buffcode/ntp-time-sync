@@ -1,11 +1,12 @@
 name: Dependabot auto-merge
 
-# pull_request_target gives Dependabot PRs a token that may enable auto-merge.
+# Uses pull_request, not pull_request_target: GitHub blocks pull_request_target
+# on public repositories by default. Dependabot-triggered pull_request runs get
+# the job-level write permissions below. Fork PRs still get a read-only token.
 # This workflow never checks out or runs code from the PR.
-on: pull_request_target
+on: pull_request
 
-permissions:
-  contents: read
+permissions: {}
 
 jobs:
   auto-merge:
