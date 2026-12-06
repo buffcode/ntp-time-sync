@@ -1,0 +1,58 @@
+name: Bug report
+description: Report something that does not work as documented.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please search the existing issues first.
+        Security problems go through the [security policy](https://github.com/buffcode/ntp-time-sync/security/policy), not into a public issue.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happens, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: A minimal script that shows the problem, including the options passed to `NtpTimeSync`.
+      render: js
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error output
+      description: Stack trace or log output, if any.
+      render: shell
+  - type: input
+    id: version
+    attributes:
+      label: ntp-time-sync version
+      placeholder: "0.7.0"
+    validations:
+      required: true
+  - type: input
+    id: runtime
+    attributes:
+      label: Runtime and version
+      placeholder: "Node.js 24.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: module-format
+    attributes:
+      label: Module format
+      options:
+        - ESM (import)
+        - CommonJS (require)
+        - TypeScript
+        - Other
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: "Ubuntu 24.04"
