@@ -28,7 +28,7 @@
     "@types/node": "^22 || ^24 || ^26",
     "prettier": "3.10.3",
     "publint": "0.3.25",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "scripts": {
     "prepublishOnly": "npm run prettier:lint && npm run build",
